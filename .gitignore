@@ -1,0 +1,22 @@
+# Secrets & Local Environment (NEVER COMMIT)
+.env
+.env.*
+.dev.vars
+*.secret
+*.key
+config.json
+wrangler.toml
+wrangler.json
+wrangler.jsonc
+
+# Cloudflare / Node / Build Artifacts
+.wrangler/
+node_modules/
+dist/
+*.log
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

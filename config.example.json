@@ -1,0 +1,40 @@
+{
+  "_note": "Copy to config.json (git-ignored) and replace placeholder IDs. NEVER put DISCORD_TOKEN or secrets in this file — use Cloudflare Worker Secrets instead.",
+  "guildId": "REPLACE_WITH_DISCORD_SERVER_ID",
+  "boardRoleIds": [
+    "REPLACE_WITH_BOARD_ROLE_ID"
+  ],
+  "theme": {
+    "accentColorHex": "#1B365D",
+    "ranks": [
+      { "name": "Pawn", "minXp": 0 },
+      { "name": "Knight", "minXp": 150 },
+      { "name": "Bishop", "minXp": 350 },
+      { "name": "Rook", "minXp": 650 },
+      { "name": "Queen", "minXp": 1000 },
+      { "name": "Grandmaster", "minXp": 1500 }
+    ]
+  },
+  "subteams": {
+    "electrical": {
+      "label": "Electrical",
+      "d1Binding": "DB_ELECTRICAL",
+      "roleId": "REPLACE_WITH_ELECTRICAL_ROLE_ID",
+      "channels": {
+        "tasks": "REPLACE_WITH_TASKS_CHANNEL_ID",
+        "submissions": "REPLACE_WITH_SUBMISSIONS_CHANNEL_ID",
+        "boardLogs": "REPLACE_WITH_BOARD_LOGS_CHANNEL_ID"
+      }
+    },
+    "body_chassis": {
+      "label": "Body & Chassis",
+      "d1Binding": "DB_BODY_CHASSIS",
+      "roleId": "REPLACE_WITH_BODY_CHASSIS_ROLE_ID",
+      "channels": {
+        "tasks": "REPLACE_WITH_TASKS_CHANNEL_ID",
+        "submissions": "REPLACE_WITH_SUBMISSIONS_CHANNEL_ID",
+        "boardLogs": "REPLACE_WITH_BOARD_LOGS_CHANNEL_ID"
+      }
+    }
+  }
+}

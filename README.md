@@ -3,9 +3,11 @@
 > **A 24/7 serverless Discord task, submission, grading, and XP management bot built for [ZUFS Racing Team](https://github.com/ENGAhmedShady) (Formula Student).**
 
 [![Version](https://img.shields.io/badge/Version-v0.8%20Live-0EA5E9?style=flat-square)](#)
+[![Status](https://img.shields.io/badge/Status-Active%2024%2F7-22C55E?style=flat-square)](#)
 [![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-JavaScript-F38020?style=flat-square&logo=cloudflare&logoColor=white)](#tech-stack)
 [![Cloudflare D1](https://img.shields.io/badge/Database-Cloudflare%20D1%20(SQLite)-0F172A?style=flat-square)](#tech-stack)
 [![Discord Bot](https://img.shields.io/badge/Platform-Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](./LICENSE)
 
 ---
 
